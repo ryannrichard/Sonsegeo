@@ -1,74 +1,229 @@
 <!DOCTYPE html>
 <html lang="pt-BR" data-theme="guanyin">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Guanyin - Direitos</title>
-  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet">
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: { creme: '#F7F1DF', marinho: '#03153D', ouro: '#E4AD2E' },
-          fontFamily: { titulo: ['"Playfair Display"', 'serif'], corpo: ['Inter', 'sans-serif'] }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Guanyin - Direitos</title>
+    <link rel="icon" type="image/png" href="assets/img/logo-padrao.png">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { creme: '#F7F1DF', marinho: '#03153D', ouro: '#E4AD2E' },
+                    fontFamily: { titulo: ['"Playfair Display"', 'serif'], corpo: ['Inter', 'sans-serif'] }
+                }
+            },
+            daisyui: {
+                themes: [{
+                    guanyin: {
+                        "primary": "#E4AD2E", "primary-content": "#03153D",
+                        "secondary": "#03153D", "secondary-content": "#F7F1DF",
+                        "accent": "#E4AD2E", "neutral": "#03153D",
+                        "base-100": "#F7F1DF", "base-content": "#03153D"
+                    }
+                }]
+            }
         }
-      },
-      daisyui: {
-        themes: [{
-          guanyin: {
-            "primary": "#E4AD2E", "primary-content": "#03153D",
-            "secondary": "#03153D", "secondary-content": "#F7F1DF",
-            "accent": "#E4AD2E", "neutral": "#03153D",
-            "base-100": "#F7F1DF", "base-content": "#03153D"
-          }
-        }]
-      }
-    }
-  </script>
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: Inter, sans-serif; }
+        section[id] { scroll-margin-top: 5rem; }
+        :focus-visible { outline: 3px solid #E4AD2E; outline-offset: 2px; }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
 </head>
 
-<body class="bg-creme text-marinho font-corpo">
+<body class="bg-creme text-marinho">
 
-  <header class="sticky top-0 z-50 bg-creme border-b-2 border-marinho">
-    <div class="navbar max-w-6xl mx-auto px-4">
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-creme border-b-2 border-marinho">
+        <div class="navbar max-w-6xl mx-auto px-4">
+            <a href="main.html" class="flex-1 flex items-center gap-3">
+                <img src="assets/img/logo-padrao.png" alt="Logo Guanyin" class="h-10 w-auto">
+                <span class="font-titulo font-bold text-2xl">Guanyin</span>
+            </a>
+            <nav class="hidden sm:flex items-center gap-2" aria-label="Principal">
+                <ul class="menu menu-horizontal gap-1 text-sm font-semibold">
+                    <li><a href="canais-ajuda.html">Ajuda</a></li>
+                    <li><a href="direitos.html" aria-current="page">Direitos</a></li>
+                    <li><a href="relatos.html">Relatos</a></li>
+                </ul>
+                <img src="assets/img/logo-if.png" alt="IFRN" class="h-8 w-auto ml-2">
+            </nav>
+            <div class="dropdown dropdown-end sm:hidden">
+                <button tabindex="0" class="btn btn-ghost btn-square" aria-label="Abrir menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+                <ul tabindex="0"
+                    class="menu dropdown-content bg-creme border-2 border-marinho rounded-box mt-3 w-44 p-2 font-semibold">
+                    <li><a href="canais-ajuda.html">Ajuda</a></li>
+                    <li><a href="direitos.html">Direitos</a></li>
+                    <li><a href="relatos.html">Relatos</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
 
-      <a href="main.html" class="flex-1 flex items-center gap-3">
-        <img src="assets/img/logo-padrão.png" alt="Logo Guanyin" class="h-10 w-auto">
-        <span class="font-titulo font-bold text-2xl">Guanyin</span>
-      </a>
+    <main>
+        <section class="max-w-3xl mx-auto px-4 pt-14 pb-10 text-center">
+            <h1 class="font-titulo font-bold text-4xl md:text-5xl leading-tight">Conheça e exerça os seus direitos.</h1>
+            <p class="mt-5 font-semibold max-w-md mx-auto">Informações jurídicas em linguagem simples e prática para
+                orientar e proteger você.</p>
+        </section>
 
-      <nav class="hidden sm:flex items-center gap-2" aria-label="Principal">
-        <ul class="menu menu-horizontal gap-1 text-sm font-semibold">
-          <li><a href="canais-ajuda.html">Ajuda</a></li>
-          <li><a href="direitos.html">Direitos</a></li>
-          <li><a href="relatos.html">Relatos</a></li>
-        </ul>
-        <img src="assets/img/logo-if.png" alt="IFRN" class="h-8 w-auto ml-2">
-      </nav>
+        <div class="max-w-6xl mx-auto px-4 space-y-16 pb-12">
 
-      <div class="dropdown dropdown-end sm:hidden">
-        <button tabindex="0" class="btn btn-ghost btn-square" aria-label="Abrir menu">
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/>
-          </svg>
-        </button>
-        <ul tabindex="0" class="menu dropdown-content bg-creme border-2 border-marinho rounded-box mt-3 w-44 p-2 font-semibold">
-          <li><a href="canais-ajuda.html">Ajuda</a></li>
-          <li><a href="direitos.html">Direitos</a></li>
-          <li><a href="relatos.html">Relatos</a></li>
-        </ul>
-      </div>
+            <!-- VIOLÊNCIA DOMÉSTICA -->
+            <section id="violencia-domestica" class="grid lg:grid-cols-5 gap-8 items-start">
+                <div class="lg:col-span-3">
+                    <span class="inline-block bg-marinho text-ouro font-semibold text-sm rounded-full px-10 py-2">Violência doméstica</span>
+                    <h2 class="font-titulo font-bold text-3xl mt-6">O que é e como identificar?</h2>
+                    <p class="mt-4 leading-relaxed">No Brasil, considera-se violência doméstica qualquer ação ou omissão baseada no gênero que cause morte, lesão, sofrimento físico, sexual ou psicológico, além de dano moral ou patrimonial, no âmbito da unidade doméstica, da família ou de relação íntima de afeto.</p>
+                    <p class="mt-5 inline-block border-2 border-marinho rounded-full px-5 py-1 text-xs font-bold">Lei Maria da Penha (Lei nº 11.340/2006) e pelo Código Penal</p>
+                    <h2 class="font-titulo font-bold text-3xl mt-6">O que a lei garante?</h2>
+                    <p class="mt-4 leading-relaxed">A Lei Maria da Penha estabelece mecanismos de prevenção, proteção e assistência às mulheres em situação de violência doméstica e familiar.</p>
+                    <ul class="list-disc pl-6 mt-2 leading-relaxed">
+                        <li>Direito ao atendimento especializado e humanizado.</li>
+                        <li>Acesso às medidas protetivas de urgência.</li>
+                        <li>Assistência jurídica e social.</li>
+                        <li>Proteção contra diferentes formas de violência.</li>
+                    </ul>
+                </div>
+                <aside class="lg:col-span-2 bg-marinho text-creme rounded-[2rem] p-8">
+                    <h3 class="font-titulo font-bold text-3xl text-center">Passo a passo</h3>
+                    <ol class="mt-6 space-y-6 text-sm">
+                        <li class="flex gap-2"><span class="font-titulo text-3xl text-ouro leading-none">1.</span>
+                            <p><strong>Procure orientação.</strong> Busque uma delegacia especializada ou um serviço de atendimento à mulher.</p></li>
+                        <li class="flex gap-2"><span class="font-titulo text-3xl text-ouro leading-none">2.</span>
+                            <p><strong>Registre a ocorrência, se desejar.</strong> Procure orientação para registrar a ocorrência e solicitar proteção. O B.O. não é obrigatório para obter medidas protetivas.</p></li>
+                        <li class="flex gap-2"><span class="font-titulo text-3xl text-ouro leading-none">3.</span>
+                            <p><strong>Solicite medida protetiva.</strong> Conheça seus direitos e saiba como solicitar proteção judicial.</p></li>
+                    </ol>
+                </aside>
+            </section>
 
-    </div>
-  </header>
+            <!-- ROUBO -->
+            <section id="roubo" class="grid lg:grid-cols-5 gap-8 items-start">
+                <div class="lg:col-span-3">
+                    <span class="inline-block bg-marinho text-ouro font-semibold text-sm rounded-full px-10 py-2">Roubo</span>
+                    <h2 class="font-titulo font-bold text-3xl mt-6">O que é e como identificar?</h2>
+                    <p class="mt-4 leading-relaxed">O roubo acontece quando alguém toma um bem de outra pessoa usando violência ou ameaça, como em um assalto.</p>
+                    <ul class="list-disc pl-6 mt-2 leading-relaxed">
+                        <li>Roubo: entenda a diferença entre roubo e furto e conheça seus direitos.</li>
+                        <li>Seus direitos: saiba como buscar ajuda e quais providências tomar após um assalto.</li>
+                    </ul>
+                    <p class="mt-2 leading-relaxed"><strong>Atenção:</strong> Diferente do roubo, o furto é quando alguém pega o bem de outra pessoa sem violência ou ameaça.</p>
+                    <p class="mt-5 inline-block border-2 border-marinho rounded-full px-5 py-1 text-xs font-bold">Artigo 157 do Código Penal</p>
+                    <h2 class="font-titulo font-bold text-3xl mt-6">O que a lei garante?</h2>
+                    <p class="mt-4 leading-relaxed">O Código Penal, em seu artigo 157, define o roubo como crime e estabelece punições para quem o pratica.</p>
+                    <ul class="list-disc pl-6 mt-2 leading-relaxed">
+                        <li>Direito de procurar as autoridades e registrar a ocorrência.</li>
+                        <li>Acesso à investigação policial.</li>
+                        <li>Proteção e atendimento em caso de violência.</li>
+                        <li>Possibilidade de buscar reparação pelos prejuízos sofridos, conforme o caso.</li>
+                    </ul>
+                </div>
+                <aside class="lg:col-span-2 bg-marinho text-creme rounded-[2rem] p-8">
+                    <h3 class="font-titulo font-bold text-3xl text-center">Passo a passo</h3>
+                    <ol class="mt-6 space-y-6 text-sm">
+                        <li class="flex gap-2"><span class="font-titulo text-3xl text-ouro leading-none">1.</span>
+                            <p><strong>Procure um local seguro.</strong> Afaste-se da situação de perigo e procure ajuda. Não tente perseguir ou confrontar o responsável.</p></li>
+                        <li class="flex gap-2"><span class="font-titulo text-3xl text-ouro leading-none">2.</span>
+                            <p><strong>Registre a ocorrência.</strong> Procure uma delegacia de Polícia Civil para registrar o roubo e relatar o ocorrido.</p></li>
+                        <li class="flex gap-2"><span class="font-titulo text-3xl text-ouro leading-none">3.</span>
+                            <p><strong>Proteja seus dados e bens.</strong> Se levaram seu celular ou cartões, entre em contato com as instituições responsáveis para solicitar os bloqueios necessários.</p></li>
+                    </ol>
+                    <p class="mt-6 text-sm"><strong class="block">Atenção!</strong>No RN, roubos devem ser registrados presencialmente em uma delegacia, não pela Delegacia Virtual.</p>
+                </aside>
+            </section>
 
-  <main>
+            <!-- VIOLÊNCIA FÍSICA -->
+            <section id="violencia-fisica" class="grid lg:grid-cols-5 gap-8 items-start">
+                <div class="lg:col-span-3">
+                    <span class="inline-block bg-marinho text-ouro font-semibold text-sm rounded-full px-10 py-2">Violência física</span>
+                    <h2 class="font-titulo font-bold text-3xl mt-6">O que é e como identificar?</h2>
+                    <p class="mt-4 leading-relaxed">A violência física acontece quando alguém utiliza força física para ferir, agredir ou prejudicar a saúde de outra pessoa.</p>
+                    <ul class="list-disc pl-6 mt-2 leading-relaxed">
+                        <li>Agressões físicas: saiba identificar situações de violência e suas consequências.</li>
+                        <li>Seus direitos: conheça as formas de denunciar e buscar proteção.</li>
+                    </ul>
+                    <p class="mt-5 inline-block border-2 border-marinho rounded-full px-5 py-1 text-xs font-bold">Código Penal (Decreto-Lei nº 2.848/1940)</p>
+                    <h2 class="font-titulo font-bold text-3xl mt-6">O que a lei garante?</h2>
+                    <p class="mt-4 leading-relaxed">O Código Penal brasileiro prevê punições para diferentes formas de agressão física.</p>
+                    <ul class="list-disc pl-6 mt-2 leading-relaxed">
+                        <li>Direito de denunciar situações de violência.</li>
+                        <li>Acesso ao atendimento médico.</li>
+                        <li>Proteção e assistência às vítimas.</li>
+                        <li>Possibilidade de buscar reparação pelos danos sofridos.</li>
+                    </ul>
+                </div>
+                <aside class="lg:col-span-2 bg-marinho text-creme rounded-[2rem] p-8">
+                    <h3 class="font-titulo font-bold text-3xl text-center">Passo a passo</h3>
+                    <ol class="mt-6 space-y-6 text-sm">
+                        <li class="flex gap-2"><span class="font-titulo text-3xl text-ouro leading-none">1.</span>
+                            <p><strong>Procure um local seguro.</strong> Afaste-se da situação de perigo e procure ajuda.</p></li>
+                        <li class="flex gap-2"><span class="font-titulo text-3xl text-ouro leading-none">2.</span>
+                            <p><strong>Procure atendimento médico.</strong> Busque uma unidade de saúde caso precise de cuidados.</p></li>
+                        <li class="flex gap-2"><span class="font-titulo text-3xl text-ouro leading-none">3.</span>
+                            <p><strong>Registre a ocorrência.</strong> Procure uma delegacia para relatar a agressão e receber orientações.</p></li>
+                    </ol>
+                    <p class="mt-6 text-sm"><strong class="block">Atenção!</strong>Em situações de emergência, ligue 190. Em caso de necessidade médica, procure atendimento de saúde ou ligue 192 (SAMU).</p>
+                </aside>
+            </section>
 
-  </main>
+            <div class="text-center">
+                <a href="main.html" class="btn btn-primary bg-ouro rounded-full px-10 font-bold border-0 gap-2">Voltar ao início
+                    <img src="assets/img/icone-seta.png" alt="" class="w-4 h-4"></a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-marinho text-creme">
+        <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-3 gap-8 items-start">
+            <div class="flex items-center gap-4">
+                <img src="assets/img/logo-padrao.png" alt="" class="h-14 w-auto">
+                <span class="font-titulo font-bold text-3xl text-ouro">Guanyin</span>
+            </div>
+            <div class="text-sm">
+                <p>Fique ainda mais informado através do nosso Instagram.</p>
+                <a href="https://www.instagram.com/invisiveisajustica/" aria-label="Instagram do Guanyin"
+                    class="inline-block mt-4 text-ouro">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <rect x="3" y="3" width="18" height="18" rx="5" />
+                        <circle cx="12" cy="12" r="4" />
+                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                    </svg>
+                </a>
+            </div>
+            <div class="text-xs flex justify-between gap-4">
+                <div>
+                    <p class="font-bold text-sm mb-2">Desenvolvido por:</p>
+                    <ul class="space-y-1">
+                        <li>Aleff Lohan Ferreira da Costa</li>
+                        <li>Elis Vitória de Oliveira Damasceno</li>
+                        <li>João Gabriel Fernandes Soares</li>
+                        <li>Keyty Winslet Herculano de Oliveira</li>
+                        <li>Layse Vitória de Lima Oliveira</li>
+                        <li>Ryann Richard Soares Silva</li>
+                    </ul>
+                </div>
+                <img src="assets/img/logo-if.png" alt="" class="h-10 w-auto shrink-0">
+            </div>
+        </div>
+    </footer>
 
 </body>
+
 </html>
