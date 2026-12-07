@@ -73,103 +73,111 @@
 
   <main class="min-h-[calc(100vh-76px)]">
 
-    <!-- Seção principal -->
-    <section class="h-[650px] bg-[#F7F2DF] flex items-center justify-center px-6">
+   
+<!-- Seção principal -->
+<section class="h-[650px] max-md:h-auto max-md:min-h-[420px] bg-creme flex items-center justify-center px-6 max-md:py-12">
 
-      <div class="w-full max-w-[860px]">
+    <div class="w-full max-w-[860px] max-md:max-w-full">
 
-        <h1 class="font-serif text-8xl font-extrabold leading-tight text-marinho">
-          Canais oficiais de
-          <br>
-          ajuda e proteção
+        <h1 class="font-serif text-8xl max-md:text-4xl sm:max-md:text-5xl font-extrabold leading-tight text-marinho">
+            <span class="whitespace-nowrap max-md:whitespace-normal">Canais oficiais de</span>
+            <br>
+            ajuda e proteção
         </h1>
 
-        <p class="mt-5 text-2xl leading-tight font-medium text-marinho">
-          Encontre atendimento gratuito, sigiloso e especializado
-          mais próximo de você
+        <p class="mt-5 text-2xl max-md:text-lg leading-tight font-medium text-marinho">
+            Encontre atendimento gratuito, sigiloso e especializado
+            mais próximo de você
         </p>
 
-      </div>
+    </div>
 
-    </section>
+</section>
 
 
-    <!-- Contatos de emergência -->
-    <section class="min-h-[524px] bg-marinho text-white px-6 py-8">
+<!-- Contatos de emergência -->
+<section class="min-h-[524px] max-md:min-h-0 bg-marinho text-white px-6 py-8 max-md:py-6">
 
-      <div class="max-w-[1560px] mx-auto">
+    <div class="max-w-[1560px] mx-auto">
 
-        <h2 class="text-ouro text-2xl font-bold mb-5">
-          EMERGÊNCIA IMEDIATA
+        <h2 class="text-ouro text-2xl max-md:text-lg font-bold mb-5">
+            EMERGÊNCIA IMEDIATA
         </h2>
 
-        <div class="grid grid-cols-3 gap-16 items-center">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-16 items-center">
 
-          <!-- Ligue 180 -->
-          <a href="tel:180"
-            class="bg-ouro text-marinho rounded-2xl p-5 flex items-center gap-4 w-full max-w-[380px] min-h-[110px] hover:brightness-110 transition">
+            <!-- Ligue 180 -->
+            <a href="tel:180"
+                class="bg-ouro text-marinho rounded-2xl p-5 max-md:p-4 flex items-center gap-4 w-full max-w-[380px] max-md:max-w-full min-h-[110px] max-md:min-h-[100px] hover:brightness-110 transition">
 
-            <img src="assets/img/icone-telefone2.png" alt="Telefone" class="w-12 h-12 object-contain">
+                <img src="assets/img/icone-telefone2.png"
+                    alt="Telefone"
+                    class="w-12 h-12 max-md:w-10 max-md:h-10 object-contain shrink-0">
 
-            <div>
-              <h3 class="text-3xl font-bold whitespace-nowrap">
-                Ligue 180 -
-              </h3>
+                <div>
+                    <h3 class="text-3xl max-md:text-2xl font-bold whitespace-nowrap">
+                        Ligue 180 -
+                    </h3>
 
-              <p class="text-base leading-tight">
-                Central de Atendimento
-                <br>
-                à Mulher
-              </p>
-            </div>
+                    <p class="text-base max-md:text-sm leading-tight">
+                        Central de Atendimento
+                        <br>
+                        à Mulher
+                    </p>
+                </div>
 
-          </a>
-
-
-          <!-- Ligue 190 -->
-          <a href="tel:190"
-            class="border-[3px] border-ouro text-ouro rounded-2xl p-5 flex items-center gap-4 w-full max-w-[380px] min-h-[110px] ">
-
-            <img src="assets/img/icone-sirene.png" alt="Emergência" class="w-12 h-12 object-contain">
-
-            <div>
-              <h3 class="text-3xl font-bold whitespace-nowrap">
-                Ligue 190 -
-              </h3>
-
-              <p class="text-base leading-tight">
-                Polícia Militar
-                <br>
-                (Risco Imediato)
-              </p>
-            </div>
-
-          </a>
+            </a>
 
 
-          <!-- Ligue 100 -->
-          <a href="tel:100"
-            class="bg-ouro text-marinho rounded-2xl p-5 flex items-center gap-4 w-full max-w-[380px] min-h-[110px] hover:brightness-110 transition">
+            <!-- Ligue 190 -->
+            <a href="tel:190"
+                class="border-[3px] border-ouro text-ouro rounded-2xl p-5 max-md:p-4 flex items-center gap-4 w-full max-w-[380px] max-md:max-w-full min-h-[110px] max-md:min-h-[100px] hover:bg-ouro hover:text-marinho transition">
 
-            <img src="assets/img/icone-mao-coracao.png" alt="Direitos Humanos" class="w-12 h-12 object-contain">
+                <img src="assets/img/icone-sirene.png"
+                    alt="Emergência"
+                    class="w-12 h-12 max-md:w-10 max-md:h-10 object-contain shrink-0">
 
-            <div>
-              <h3 class="text-3xl font-bold whitespace-nowrap">
-                Ligue 100 -
-              </h3>
+                <div>
+                    <h3 class="text-3xl max-md:text-2xl font-bold whitespace-nowrap">
+                        Ligue 190 -
+                    </h3>
 
-              <p class="text-base leading-tight">
-                Direitos Humanos
-              </p>
-            </div>
+                    <p class="text-base max-md:text-sm leading-tight">
+                        Polícia Militar
+                        <br>
+                        (Risco Imediato)
+                    </p>
+                </div>
 
-          </a>
+            </a>
+
+
+            <!-- Ligue 100 -->
+            <a href="tel:100"
+                class="bg-ouro text-marinho rounded-2xl p-5 max-md:p-4 flex items-center gap-4 w-full max-w-[380px] max-md:max-w-full min-h-[110px] max-md:min-h-[100px] hover:brightness-110 transition">
+
+                <img src="assets/img/icone-mao-coracao.png"
+                    alt="Direitos Humanos"
+                    class="w-12 h-12 max-md:w-10 max-md:h-10 object-contain shrink-0">
+
+                <div>
+                    <h3 class="text-3xl max-md:text-2xl font-bold whitespace-nowrap">
+                        Ligue 100 -
+                    </h3>
+
+                    <p class="text-base max-md:text-sm leading-tight">
+                        Direitos Humanos
+                    </p>
+                </div>
+
+            </a>
 
         </div>
 
-      </div>
+    </div>
 
-    </section>
+</section>
+
 
     <!-- Onde buscar apoio -->
     <section class="min-h-screen bg-[#F7F2DF] text-marinho px-6 py-16 flex flex-col justify-center">
