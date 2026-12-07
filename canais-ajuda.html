@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="pt-BR" data-theme="guanyin">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Guanyin - Ajuda</title>
+  <link rel="icon" type="image/png" href="assets/img/logo-padrao.png">
   <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
@@ -37,7 +41,7 @@
     <div class="navbar max-w-6xl mx-auto px-4">
 
       <a href="main.html" class="flex-1 flex items-center gap-3">
-        <img src="assets/img/logo-padrão.png" alt="Logo Guanyin" class="h-10 w-auto">
+        <img src="assets/img/logo-padrao.png" alt="Logo Guanyin" class="h-10 w-auto">
         <span class="font-titulo font-bold text-2xl">Guanyin</span>
       </a>
 
@@ -52,11 +56,13 @@
 
       <div class="dropdown dropdown-end sm:hidden">
         <button tabindex="0" class="btn btn-ghost btn-square" aria-label="Abrir menu">
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-            <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/>
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+            stroke-width="2">
+            <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
         </button>
-        <ul tabindex="0" class="menu dropdown-content bg-creme border-2 border-marinho rounded-box mt-3 w-44 p-2 font-semibold">
+        <ul tabindex="0"
+          class="menu dropdown-content bg-creme border-2 border-marinho rounded-box mt-3 w-44 p-2 font-semibold">
           <li><a href="canais-ajuda.html">Ajuda</a></li>
           <li><a href="direitos.html">Direitos</a></li>
           <li><a href="relatos.html">Relatos</a></li>
@@ -66,9 +72,806 @@
     </div>
   </header>
 
-  <main>
+  <main class="min-h-[calc(100vh-76px)]">
+
+
+    <!-- Seção principal -->
+    <section
+      class="h-[650px] max-md:h-auto max-md:min-h-[420px] bg-creme flex items-center justify-center px-6 max-md:py-12">
+
+      <div class="w-full max-w-[860px] max-md:max-w-full">
+
+        <h1 class="font-serif text-8xl max-md:text-4xl sm:max-md:text-5xl font-extrabold leading-tight text-marinho">
+          <span class="whitespace-nowrap max-md:whitespace-normal">Canais oficiais de</span>
+          <br>
+          ajuda e proteção
+        </h1>
+
+        <p class="mt-5 text-2xl max-md:text-lg leading-tight font-medium text-marinho">
+          Encontre atendimento gratuito, sigiloso e especializado
+          mais próximo de você
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- Contatos de emergência -->
+    <section class="min-h-[524px] max-md:min-h-0 bg-marinho text-white px-6 py-8 max-md:py-6">
+
+      <div class="max-w-[1560px] mx-auto">
+
+        <h2 class="text-ouro text-2xl max-md:text-lg font-bold mb-5">
+          EMERGÊNCIA IMEDIATA
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-16 items-center">
+
+          <!-- Ligue 180 -->
+          <a href="tel:180"
+            class="bg-ouro text-marinho rounded-2xl p-5 max-md:p-4 flex items-center gap-4 w-full max-w-[380px] max-md:max-w-full min-h-[110px] max-md:min-h-[100px] hover:brightness-110 transition">
+
+            <img src="assets/img/icone-telefone2.png" alt="Telefone"
+              class="w-12 h-12 max-md:w-10 max-md:h-10 object-contain shrink-0">
+
+            <div>
+              <h3 class="text-3xl max-md:text-2xl font-bold whitespace-nowrap">
+                Ligue 180 -
+              </h3>
+
+              <p class="text-base max-md:text-sm leading-tight">
+                Central de Atendimento
+                <br>
+                à Mulher
+              </p>
+            </div>
+
+          </a>
+
+
+          <!-- Ligue 190 -->
+          <a href="tel:190"
+            class="border-[3px] border-ouro text-ouro rounded-2xl p-5 max-md:p-4 flex items-center gap-4 w-full max-w-[380px] max-md:max-w-full min-h-[110px] max-md:min-h-[100px] hover:bg-ouro hover:text-marinho transition">
+
+            <img src="assets/img/icone-sirene.png" alt="Emergência"
+              class="w-12 h-12 max-md:w-10 max-md:h-10 object-contain shrink-0">
+
+            <div>
+              <h3 class="text-3xl max-md:text-2xl font-bold whitespace-nowrap">
+                Ligue 190 -
+              </h3>
+
+              <p class="text-base max-md:text-sm leading-tight">
+                Polícia Militar
+                <br>
+                (Risco Imediato)
+              </p>
+            </div>
+
+          </a>
+
+
+          <!-- Ligue 100 -->
+          <a href="tel:100"
+            class="bg-ouro text-marinho rounded-2xl p-5 max-md:p-4 flex items-center gap-4 w-full max-w-[380px] max-md:max-w-full min-h-[110px] max-md:min-h-[100px] hover:brightness-110 transition">
+
+            <img src="assets/img/icone-mao-coracao.png" alt="Direitos Humanos"
+              class="w-12 h-12 max-md:w-10 max-md:h-10 object-contain shrink-0">
+
+            <div>
+              <h3 class="text-3xl max-md:text-2xl font-bold whitespace-nowrap">
+                Ligue 100 -
+              </h3>
+
+              <p class="text-base max-md:text-sm leading-tight">
+                Direitos Humanos
+              </p>
+            </div>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Onde buscar apoio -->
+    <section class="min-h-screen bg-[#F7F2DF] text-marinho px-6 py-16 flex flex-col justify-center">
+
+      <div class="max-w-[1560px] w-full mx-auto">
+
+        <!-- Título -->
+        <div class="text-center mb-12">
+
+          <h2 class="font-serif text-5xl md:text-6xl font-extrabold">
+            Onde buscar apoio?
+          </h2>
+
+          <p class="text-xl mt-4">
+            Filtre por tipo de atendimento para encontrar o serviço ideal:
+          </p>
+
+        </div>
+
+        <!-- Filtro -->
+        <div class="mb-6">
+
+          <button
+            class="bg-marinho text-ouro border-2 border-ouro rounded-full px-16 py-3 text-xl font-medium hover:bg-ouro hover:text-marinho transition">
+            Todos
+          </button>
+
+        </div>
+
+        <!-- Cards de atendimento -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+          <!-- Delegacia da Mulher -->
+          <div class="border-2 border-marinho rounded-xl p-5 flex flex-col justify-between min-h-[360]">
+
+            <div>
+
+              <h3 class="text-3xl font-bold leading-tight">
+                Delegacia de Defesa da Mulher (DDM)
+              </h3>
+
+              <p class="mt-5 text-xl leading-tight">
+                Atendimento especializado 24h
+              </p>
+
+            </div>
+
+            <div class="mt-6 space-y-2">
+
+              <a href="tel:+558432325468"
+                class="block text-center bg-ouro text-marinho rounded-full py-2 font-medium hover:brightness-110 transition">
+                Ligar agora
+              </a>
+
+              <a href="https://www.google.com/maps/search/?api=1&query=Delegacia+de+Assistência+à+Mulher+DEAM+Zona+Norte+Natal+RN](https://www.google.com/maps/search/?api=1&query=Delegacia+de+Assistência+à+Mulher+DEAM+Zona+Norte+Natal+RN)
+" class="block text-center border-2 border-marinho rounded-full py-1 font-medium hover:bg-marinho hover:text-white transition">
+                Ver endereço
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- Defensoria Pública -->
+          <div class="border-2 border-marinho rounded-xl p-5 flex flex-col justify-between min-h-[360px]">
+
+            <div>
+
+              <h3 class="text-3xl font-bold leading-tight">
+                Defensoria Pública do Estado
+              </h3>
+
+              <p class="mt-5 text-xl leading-tight mt-2">
+                Orientação jurídica gratuita e defesa de direitos
+              </p>
+
+            </div>
+
+            <div class="mt-6 space-y-2">
+
+              <a href="tel:+5584998141118"
+                class="block text-center bg-ouro text-marinho rounded-full py-2 font-medium hover:brightness-110 transition">
+                Ligar agora
+              </a>
+
+              <a href="https://www.google.com/maps/search/?api=1&query=Defensoria+Publica+do+Estado+do+Rio+Grande+do+Norte+R+Fosforita+2327+Natal+RN](https://www.google.com/maps/search/?api=1&query=Defensoria+Publica+do+Estado+do+Rio+Grande+do+Norte+R+Fosforita+2327+Natal+RN)"
+                class="block text-center border-2 border-marinho rounded-full py-1 font-medium hover:bg-marinho hover:text-white transition">
+                Ver endereço
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- CRAM -->
+          <div class="border-2 border-marinho rounded-xl p-5 flex flex-col justify-between min-h-[360px]">
+
+            <div>
+
+              <h3 class="text-3xl font-bold leading-tight">
+                Centros de Referência de Atendimento (CRAM)
+              </h3>
+
+              <p class="mt-5 text-xl leading-tight">
+                Apoio social, psicológico e orientação
+              </p>
+
+            </div>
+
+            <div class="mt-6 space-y-2">
+
+              <a href="tel:+558432324875"
+                class="block text-center bg-ouro text-marinho rounded-full py-2 font-medium hover:brightness-110 transition">
+                Ligar agora
+              </a>
+
+              <a href="https://www.google.com/maps/search/?api=1&query=Centro+de+Referencia+Mulher+Cidada+Elisabeth+Nasser+Natal+RN](https://www.google.com/maps/search/?api=1&query=Centro+de+Referencia+Mulher+Cidada+Elisabeth+Nasser+Natal+RN)"
+                class="block text-center border-2 border-marinho rounded-full py-1 font-medium hover:bg-marinho hover:text-white transition">
+                Ver endereço
+              </a>
+
+            </div>
+
+          </div>
+
+
+          <!-- Abrigos -->
+          <div class="border-2 border-marinho rounded-xl p-5 flex flex-col justify-between min-h-[360px]">
+
+            <div>
+
+              <h3 class="text-3xl font-bold leading-tight">
+                Serviço de Acolhimento e Abrigos
+              </h3>
+
+              <p class="mt-5 text-xl leading-tight">
+                Proteção temporária e moradia segura
+              </p>
+
+            </div>
+
+            <div class="mt-6 space-y-2">
+
+              <a href="tel:180"
+                class="block text-center bg-ouro text-marinho rounded-full py-2 font-medium hover:brightness-110 transition">
+                Ligar agora
+              </a>
+
+              <a href="https://www.google.com/maps/search/?api=1&query=Centro+de+Referencia+Mulher+Cidada+Elisabeth+Nasser+Natal+RN](https://www.google.com/maps/search/?api=1&query=Centro+de+Referencia+Mulher+Cidada+Elisabeth+Nasser+Natal+RN)"
+                class="block text-center border-2 border-marinho rounded-full py-1 font-medium hover:bg-marinho hover:text-white transition">
+                Ver endereço
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- Seção de Delegacias -->
+    <section class="min-h-screen bg-creme text-marinho px-8 py-16 flex items-center">
+
+      <div class="max-w-[1560px] w-full mx-auto">
+
+        <!-- Cabeçalho -->
+        <div class="flex items-center gap-6 mb-12">
+
+          <button
+            class="bg-marinho text-ouro border-2 border-ouro rounded-full px-16 py-4 text-2xl hover:bg-ouro hover:text-marinho transition">
+            Delegacias
+          </button>
+
+          <img src="assets/img/icone-telefone.png" alt="Telefone" class="w-16 h-16 object-contain">
+
+        </div>
+
+
+        <!-- Lista de delegacias -->
+        <div class="space-y-12">
+
+
+          <!-- DEAM ZLOS -->
+          <div>
+
+            <h2 class="text-3xl font-bold mb-4">
+              DEAM ZLOS
+            </h2>
+
+            <div class="text-xl leading-snug">
+
+              <p>
+                <strong>Atendimento:</strong> Violência Doméstica e de Gênero
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Av. Capitão-Mor Gouveia, 1339, Nossa Senhora de Nazaré, Natal - RN
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Av. Joda 2022
+              </p>
+
+              <p>
+                <strong>Telefone:</strong>
+                <a href="tel:+558433423309" class="font-bold hover:underline">
+                  (84) 3342-2309
+                </a>
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- DEAM Zona Norte -->
+          <div>
+
+            <h2 class="text-3xl font-bold mb-4">
+              DEAM Zona Norte
+            </h2>
+
+            <div class="text-xl leading-snug">
+
+              <p>
+                <strong>Atendimento:</strong> Violência e orientação na Zona Norte
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Av. Doutor João Medeiros Filho, 2141, Potengi, Natal - RN
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Av. Jor. Jofos da Cazarra, 7000, Nadi, Natal - RN
+              </p>
+
+              <p>
+                <strong>Telefone:</strong>
+                <a href="tel:+558432325468" class="font-bold hover:underline">
+                  (84) 3232-5468
+                </a>
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- Central de Flagrantes -->
+          <div>
+
+            <h2 class="text-3xl font-bold mb-4">
+              Central de Flagrantes da
+              <br>
+              Polícia Civil (Plantão 24h)
+            </h2>
+
+            <div class="text-xl leading-snug">
+
+              <p>
+                <strong>Atendimento:</strong> Plantão para ocorrências urgentes e medidas protetivas
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Av. Interventor Mário Câmara, 2550, Cidade da Esperança, Natal - RN
+              </p>
+
+              <p>
+                <strong>Telefone:</strong>
+                <a href="tel:+5584932324074" class="font-bold hover:underline">
+                  (84) 3232-4074
+                </a>
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- DECC -->
+          <div>
+
+            <h2 class="text-3xl font-bold mb-4">
+              DECC - Delegacia de Crimes Cibernéticos
+            </h2>
+
+            <div class="text-xl leading-snug">
+
+              <p>
+                <strong>Atendimento:</strong> Fraudes digitais, extorsão e golpes virtuais
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Av. Antônio Basílio, 3006, Lagoa Nova, Natal - RN
+              </p>
+
+              <p>
+                <strong>Telefone:</strong>
+                <a href="tel:+5584932326991" class="font-bold hover:underline">
+                  (84) 3232-6991
+                </a>
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Seção de Defensoria Pública -->
+    <section class="min-h-screen bg-creme text-marinho px-8 py-16 flex items-center">
+
+      <div class="max-w-[1560px] w-full mx-auto">
+
+        <!-- Cabeçalho -->
+        <div class="flex items-center gap-6 mb-12">
+
+          <button
+            class="bg-marinho text-ouro border-2 border-ouro rounded-full px-16 py-4 text-2xl hover:bg-ouro hover:text-marinho transition">
+            Defensoria Pública
+          </button>
+
+          <img src="assets/img/icone-balança.png" alt="balança" class="w-16 h-16 object-contain">
+
+        </div>
+
+
+        <!-- Lista de Defensoria Pública -->
+        <div class="space-y-12">
+
+
+          <!-- Núcleo de Defesa da Mulher (NUDEM) - DPE/RN -->
+          <div>
+
+            <h2 class="text-3xl font-bold mb-4">
+              Núcleo de Defesa da Mulher (NUDEM) - DPE/RN
+            </h2>
+
+            <div class="text-xl leading-snug">
+
+              <p>
+                <strong>Atendimento:</strong> Orientação jurídica gratuita e acolhimento legal
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Rua Fosforita, 2327, Lagoa Nova, Natal - RN
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Av. Senador Salgado Filho, 2866
+              </p>
+
+              <p>
+                <strong>WhatsApp:</strong> (84) 99814-1118
+              </p>
+
+              <p>
+                <strong>Telefone:</strong>
+                <a href="tel:+5584931903555" class="font-bold hover:underline">
+                  (84) 3190-3555
+                </a>
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- NAMVID — Núcleo de Apoio à Mulher Vítima de Violência (Ministério Público do RN) -->
+          <div>
+
+            <h2 class="text-3xl font-bold mb-4">
+              NAMVID — Núcleo de Apoio à Mulher Vítima de Violência (Ministério Público do RN)
+            </h2>
+
+            <div class="text-xl leading-snug">
+
+              <p>
+                <strong>Atendimento:</strong> Atuação dos promotores de justiça na defesa dos direitos das mulheres,
+                fiscalização de medidas protetivas e acompanhamento criminal.
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Rua Promotor Manoel Alves Pessoa Neto, 97 — Candelária, Natal - RN.
+              </p>
+
+              <p>
+                <strong>Telefone:</strong>
+                <a href="tel:+5584932327150" class="font-bold hover:underline">
+                  (84) 3232-7150
+                </a>
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- Núcleo de Atendimento da Zona Norte (DPE/RN) -->
+          <div>
+
+            <h2 class="text-3xl font-bold mb-4">
+              Núcleo de Atendimento da Zona Norte (DPE/RN)
+            </h2>
+
+            <div class="text-xl leading-snug">
+
+              <p>
+                <strong>Atendimento:</strong> Assistência jurídica gratuita descentralizada para moradores da Zona Norte
+                em causas cívis, criminais e de família.
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Av. Dr. João Medeiros Filho, 2141 — Potengi, Natal - RN (Complexo da
+                Cidadania / Central do Cidadão).
+              </p>
+
+              <p>
+                <strong>WhatsApp:</strong>
+                <a href="tel:+5584999245616" class="font-bold hover:underline">
+                  (84) 99924-5616
+                </a>
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- Núcleo Especializado de Defesa da Criança e do Adolescente (NUDCA) -->
+          <div>
+
+            <h2 class="text-3xl font-bold mb-4">
+              Núcleo Especializado de Defesa da Criança e do Adolescente (NUDCA)
+            </h2>
+
+            <div class="text-xl leading-snug">
+
+              <p>
+                <strong>Atendimento:</strong> Proteção jurídica e acompanhamento de vítimas menores de 18 anos em
+                situação de violência, abuso ou negligência.
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Rua Seridó, 725 — Petrópolis, Natal - RN.
+              </p>
+
+              <p>
+                <strong>Telefone/WhatsApp:</strong>
+                <a href="tel:+5584999440136" class="font-bold hover:underline">
+                  (84) 99944-0136
+                </a>
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+    <!-- SEÇÃO DE APOIO PSICOLOGICO-->
+
+    <!-- Seção de Apoio Psicológico -->
+    <section class="min-h- bg-creme text-marinho px-8 py-16  items-center">
+
+      <div class="max-w-[1560px] w-full mx-auto">
+
+        <!-- Cabeçalho -->
+        <div class="flex items-center gap-6 mb-12">
+
+          <button
+            class="bg-marinho text-ouro border-2 border-ouro rounded-full px-16 py-4 text-2xl hover:bg-ouro hover:text-marinho transition">
+            Apoio Psicológico
+          </button>
+
+          <img src="assets/img/icone-coracao.png" alt="coração feito por duas mãos apertadas"
+            class="w-16 h-16 object-contain">
+
+        </div>
+
+
+        <!-- Lista de Apoio Psicológico -->
+        <div class="space-y-12">
+
+
+          <!-- CAPS II Leste (Centro de Atenção Psicossocial) -->
+          <div>
+
+            <h2 class="text-3xl font-bold mb-4">
+              CAPS II Leste (Centro de Atenção Psicossocial)
+            </h2>
+
+            <div class="text-xl leading-snug">
+
+              <p>
+                <strong>Atendimento:</strong> Acolhimento psicológico e psiquiátrico
+                gratuito (porta aberta, sem necessidade de agendamento prévio para crise) para moradores das zonas Leste
+                e Sul.
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Rua Trairi, 636 — Petrópolis, Natal - RN.
+              </p>
+
+              <p>
+                <strong>Telefone:</strong>
+                <a href="tel:+5584932328424" class="font-bold hover:underline">
+                  (84) 3232-8424
+                </a>
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- CAPS III Zona Norte (Atendimento 24h) -->
+          <div>
+
+            <h2 class="text-3xl font-bold mb-4">
+              CAPS III Zona Norte (Atendimento 24h)
+            </h2>
+
+            <div class="text-xl leading-snug">
+
+              <p>
+                <strong>Atendimento:</strong> Acolhimento psicológico, psiquiátrico e suporte intensivo 24 horas
+                por dia (inclusive fins de semana) para crises agudas e traumas na Zona Norte.
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Av. Senhor do Bonfim, s/n — Conjunto Santarém, Potengi, Natal - RN.
+              </p>
+
+              <p>
+                <strong>Telefone:</strong>
+                <a href="tel:+5584932325582" class="font-bold hover:underline">
+                  (84) 3232-5582
+                </a>
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!--SEÇÃO ABRIGOS-->
+
+    <!-- Seção de Abrigos -->
+    <section class="bg-creme text-marinho px-8 pb-16 items-center">
+
+      <div class="max-w-[1560px] w-full mx-auto">
+
+        <!-- Cabeçalho -->
+        <div class="flex items-center gap-6 mb-12">
+
+          <button
+            class="bg-marinho text-ouro border-2 border-ouro rounded-full px-16 py-4 text-2xl hover:bg-ouro hover:text-marinho transition">
+            Abrigos
+          </button>
+
+          <img src="assets/img/icone-coracao.png" alt="coração feito por duas mãos apertadas"
+            class="w-16 h-16 object-contain">
+
+        </div>
+
+
+        <!-- Lista de Abrigos -->
+        <div class="space-y-12">
+
+
+          <!-- Casa Abrigo Clara Camarão -->
+          <div>
+
+            <h2 class="text-3xl font-bold mb-4">
+              Casa Abrigo Clara Camarão
+            </h2>
+
+            <div class="text-xl leading-snug">
+
+              <p>
+                <strong>Atendimento:</strong> Moradia sigilosa, proteção integral e acolhimento temporário
+                seguro para mulheres em risco iminente de morte e seus filhos menores.
+                e Sul.
+              </p>
+
+              <p>
+                <strong>Telefone (Encaminhamento / Emergência):</strong>
+                <a href="tel:+5584932324875" class="font-bold hover:underline">
+                  (84) 3232-4875
+                </a>
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- Centro Pop -->
+          <div>
+
+            <h2 class="text-3xl font-bold mb-4">
+              Centro Pop
+            </h2>
+
+            <div class="text-xl leading-snug">
+
+              <p>
+                <strong>Atendimento:</strong> Porta de entrada para triagem, alimentação,
+                higiene e encaminhamento imediato para abrigos e albergues públicos
+                da cidade para qualquer adulto desabrigado ou expulso de casa.
+              </p>
+
+              <p>
+                <strong>Endereço:</strong> Rua São Tomé, 456 — Cidade Alta, Natal - RN.
+              </p>
+
+              <p>
+                <strong>Telefone:</strong>
+                <a href="tel:+5584932329230" class="font-bold hover:underline">
+                  (84) 3232-9230
+                </a>
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
 
   </main>
+  <footer class="bg-marinho text-creme">
+    <div class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-2 md:grid-cols-3 gap-6 items-start">
 
+      <div class="flex flex-col gap-3 md:contents">
+
+        <div class="flex items-center gap-4">
+          <img src="assets/img/logo-padrao.png" alt="" class="hidden md:block h-14 w-auto">
+          <span class="font-titulo font-bold text-2xl md:text-3xl text-ouro">Guanyin</span>
+        </div>
+
+        <div class="text-sm">
+          <p>Fique ainda mais informado através do nosso Instagram.</p>
+          <a href="https://www.instagram.com/invisiveisajustica/" aria-label="Instagram do Guanyin"
+            class="inline-block mt-3 text-ouro">
+            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+            </svg>
+          </a>
+        </div>
+
+      </div>
+
+      <div
+        class="border-l border-creme/60 pl-5 md:border-0 md:pl-0 text-xs flex flex-col md:flex-row md:justify-between gap-3">
+        <div>
+          <p class="font-bold text-sm mb-2">Desenvolvido por:</p>
+          <ul class="space-y-1">
+            <li>Aleff Lohan Ferreira da Costa</li>
+            <li>Elis Vitória de Oliveira Damasceno</li>
+            <li>João Gabriel Fernandes Soares</li>
+            <li>Keyty Winslet Herculano de Oliveira</li>
+            <li>Layse Vitória de Lima Oliveira</li>
+            <li>Ryann Richard Soares Silva</li>
+          </ul>
+        </div>
+        <img src="assets/img/logo-if.png" alt="" class="h-10 w-auto self-end shrink-0">
+      </div>
+
+    </div>
+  </footer>
 </body>
+
 </html>
