@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="guanyin">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Guanyin - Sobre nós</title>
+    <link rel="icon" type="image/png" href="assets/img/logo-padrao.png">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.14/dist/full.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { creme: '#F7F1DF', marinho: '#03153D', ouro: '#E4AD2E' },
+                    fontFamily: { titulo: ['"Playfair Display"', 'serif'], corpo: ['Inter', 'sans-serif'] }
+                }
+            },
+            daisyui: {
+                themes: [{
+                    guanyin: {
+                        "primary": "#E4AD2E", "primary-content": "#03153D",
+                        "secondary": "#03153D", "secondary-content": "#F7F1DF",
+                        "accent": "#E4AD2E", "neutral": "#03153D",
+                        "base-100": "#F7F1DF", "base-content": "#03153D"
+                    }
+                }]
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: Inter, sans-serif; }
+        :focus-visible { outline: 3px solid #E4AD2E; outline-offset: 2px; }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    </style>
+</head>
+
+<body class="bg-creme text-marinho">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-creme border-b-2 border-marinho">
+        <div class="navbar max-w-6xl mx-auto px-4">
+            <a href="index.html" class="flex-1 flex items-center gap-3">
+                <img src="assets/img/logo-padrao.png" alt="Logo Guanyin" class="h-10 w-auto">
+                <span class="font-titulo font-bold text-2xl">Guanyin</span>
+            </a>
+            <nav class="hidden sm:flex items-center gap-2" aria-label="Principal">
+                <ul class="menu menu-horizontal gap-1 text-sm font-semibold">
+                    <li><a href="canais-ajuda.html">Ajuda</a></li>
+                    <li><a href="direitos.html">Direitos</a></li>
+                    <li><a href="relatos.html">Relatos</a></li>
+                    <li><a href="sobre-nos.html" aria-current="page">Sobre nós</a></li>
+                </ul>
+                <img src="assets/img/logo-if.png" alt="IFRN" class="h-8 w-auto ml-2">
+            </nav>
+            <div class="dropdown dropdown-end sm:hidden">
+                <button tabindex="0" class="btn btn-ghost btn-square" aria-label="Abrir menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+                <ul tabindex="0"
+                    class="menu dropdown-content bg-creme border-2 border-marinho rounded-box mt-3 w-44 p-2 font-semibold">
+                    <li><a href="canais-ajuda.html">Ajuda</a></li>
+                    <li><a href="direitos.html">Direitos</a></li>
+                    <li><a href="relatos.html">Relatos</a></li>
+                    <li><a href="sobre-nos.html">Sobre nós</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- TÍTULO -->
+        <section class="max-w-3xl mx-auto px-4 py-20 md:py-28 text-center">
+            <h1 class="font-titulo font-bold text-4xl md:text-5xl">Conheça nossa equipe</h1>
+            <p class="mt-8 text-lg md:text-xl font-semibold max-w-md mx-auto">Nós pesquisamos e estudamos para trazer o melhor para você.</p>
+        </section>
+
+        <!-- QUEM SOMOS -->
+        <section class="bg-marinho text-creme">
+            <div class="max-w-6xl mx-auto px-4 py-16 md:py-20 text-lg md:text-xl leading-snug">
+                <p>Somos estudantes do Instituto Federal do Rio Grande do Norte (IFRN), Campus Natal–Zona Norte. Unimos alunos dos cursos de <strong>Comércio</strong> e <strong>Informática para Internet</strong> com um objetivo em comum: transformar pesquisa e educação em acolhimento real para a nossa comunidade.</p>
+                <p class="mt-2">O <strong>Guanyin</strong> nasceu da escuta de moradores e comerciantes da Zona Norte de Natal. Criamos este espaço gratuito e seguro para reunir direitos, caminhos de proteção e canais oficiais de ajuda em uma linguagem simples, clara e acessível para todos.</p>
+            </div>
+        </section>
+
+        <div class="max-w-6xl mx-auto px-4 py-16 space-y-16">
+
+            <!-- COMÉRCIO -->
+            <section aria-labelledby="comercio">
+                <h2 id="comercio" class="inline-block bg-marinho text-ouro font-bold text-xs rounded-full px-10 py-2">Alunos de Comércio</h2>
+                <ul class="mt-10 flex flex-wrap justify-center gap-y-10">
+                    <li class="w-1/2 md:w-1/4 px-3 flex flex-col items-center">
+                        <img src="assets/img/vitoria.png" alt="Foto de Vitória Christini Silva de França" class="w-full max-w-[150px] aspect-[3/4] object-cover rounded-2xl border-2 border-ouro bg-gray-300">
+                        <p class="mt-2 text-xs font-bold text-center max-w-[150px]">Vitória Christini Silva de França</p>
+                    </li>
+                    <li class="w-1/2 md:w-1/4 px-3 flex flex-col items-center">
+                        <img src="assets/img/marjory.png" alt="Foto de Marjory Ellen de Assis Pontes" class="w-full max-w-[150px] aspect-[3/4] object-cover rounded-2xl border-2 border-ouro bg-gray-300">
+                        <p class="mt-2 text-xs font-bold text-center max-w-[150px]">Marjory Ellen de Assis Pontes</p>
+                    </li>
+                    <li class="w-1/2 md:w-1/4 px-3 flex flex-col items-center">
+                        <img src="assets/img/bia.png" alt="Foto de Maria Beatriz" class="w-full max-w-[150px] aspect-[3/4] object-cover rounded-2xl border-2 border-ouro bg-gray-300">
+                        <p class="mt-2 text-xs font-bold text-center max-w-[150px]">Maria Beatriz Praia de Souza</p>
+                    </li>
+                    <li class="w-1/2 md:w-1/4 px-3 flex flex-col items-center">
+                        <img src="assets/img/gabi.png" alt="Foto de Gabriela Brunielle Santos Pereira" class="w-full max-w-[150px] aspect-[3/4] object-cover rounded-2xl border-2 border-ouro bg-gray-300">
+                        <p class="mt-2 text-xs font-bold text-center max-w-[150px]">Gabriela Brunielle Santos Pereira</p>
+                    </li>
+                    <li class="w-1/2 md:w-1/4 px-3 flex flex-col items-center">
+                        <img src="assets/img/jasmyn.png" alt="Foto de Jasmyn Fernanda de Macedo da Silva Basilio" class="w-full max-w-[150px] aspect-[3/4] object-cover rounded-2xl border-2 border-ouro bg-gray-300">
+                        <p class="mt-2 text-xs font-bold text-center max-w-[150px]">Jasmyn Fernanda de Macedo da Silva Basilio</p>
+                    </li>
+                    <li class="w-1/2 md:w-1/4 px-3 flex flex-col items-center">
+                        <img src="assets/img/sara.png" alt="Foto de Sarah Gabriele Amaro Avelino" class="w-full max-w-[150px] aspect-[3/4] object-cover rounded-2xl border-2 border-ouro bg-gray-300">
+                        <p class="mt-2 text-xs font-bold text-center max-w-[150px]">Sarah Gabriele Amaro Avelino</p>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- INFORMÁTICA -->
+            <section aria-labelledby="informatica">
+                <h2 id="informatica" class="inline-block bg-marinho text-ouro font-bold text-xs rounded-full px-10 py-2">Alunos de Informática p/ Internet</h2>
+                <ul class="mt-10 flex flex-wrap justify-center gap-y-10">
+                    <li class="w-1/2 md:w-1/4 px-3 flex flex-col items-center">
+                        <img src="assets/img/layse.png" alt="Foto de Layse Vitória de Lima Oliveira" class="w-full max-w-[150px] aspect-[3/4] object-cover rounded-2xl border-2 border-ouro bg-gray-300">
+                        <p class="mt-2 text-xs font-bold text-center max-w-[150px]">Layse Vitória de Lima Oliveira</p>
+                    </li>
+                    <li class="w-1/2 md:w-1/4 px-3 flex flex-col items-center">
+                        <img src="assets/img/keyty.png" alt="Foto de Keyty Winslet Herculano de Oliveira" class="w-full max-w-[150px] aspect-[3/4] object-cover rounded-2xl border-2 border-ouro bg-gray-300">
+                        <p class="mt-2 text-xs font-bold text-center max-w-[150px]">Keyty Winslet Herculano de Oliveira</p>
+                    </li>
+                    <li class="w-1/2 md:w-1/4 px-3 flex flex-col items-center">
+                        <img src="assets/img/elis.png" alt="Foto de Elis Vitória de Oliveira Damasceno" class="w-full max-w-[150px] aspect-[3/4] object-cover rounded-2xl border-2 border-ouro bg-gray-300">
+                        <p class="mt-2 text-xs font-bold text-center max-w-[150px]">Elis Vitória de Oliveira Damasceno</p>
+                    </li>
+                    <li class="w-1/2 md:w-1/4 px-3 flex flex-col items-center">
+                        <img src="assets/img/gabriel.png" alt="Foto de João Gabriel Fernandes Soares" class="w-full max-w-[150px] aspect-[3/4] object-cover rounded-2xl border-2 border-ouro bg-gray-300">
+                        <p class="mt-2 text-xs font-bold text-center max-w-[150px]">João Gabriel Fernandes Soares</p>
+                    </li>
+                    <li class="w-1/2 md:w-1/4 px-3 flex flex-col items-center">
+                        <img src="assets/img/aleff.png" alt="Foto de Aleff Lohan Ferreira da Costa" class="w-full max-w-[150px] aspect-[3/4] object-cover rounded-2xl border-2 border-ouro bg-gray-300">
+                        <p class="mt-2 text-xs font-bold text-center max-w-[150px]">Aleff Lohan Ferreira da Costa</p>
+                    </li>
+                    <li class="w-1/2 md:w-1/4 px-3 flex flex-col items-center">
+                        <img src="assets/img/ryann.png" alt="Foto de Ryann Richard Soares Silva" class="w-full max-w-[150px] aspect-[3/4] object-cover rounded-2xl border-2 border-ouro bg-gray-300">
+                        <p class="mt-2 text-xs font-bold text-center max-w-[150px]">Ryann Richard Soares Silva</p>
+                    </li>
+                </ul>
+            </section>
+
+            <div class="text-center">
+                <a href="index.html" class="btn btn-primary bg-ouro rounded-full px-10 font-bold border-0">Voltar ao início</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-marinho text-creme border-t-2 border-ouro">
+        <div class="max-w-6xl mx-auto px-4 py-8 grid grid-cols-2 md:grid-cols-3 gap-6 items-start">
+
+            <!-- Coluna esquerda no mobile (no desktop, vira 2 colunas soltas) -->
+            <div class="flex flex-col gap-3 md:contents">
+                <div class="flex items-center gap-4">
+                    <img src="assets/img/logo-padrao.png" alt="" class="hidden md:block h-14 w-auto">
+                    <span class="font-titulo font-bold text-2xl md:text-3xl text-ouro">Guanyin</span>
+                </div>
+                <div class="text-sm">
+                    <p>Fique ainda mais informado através do nosso Instagram.</p>
+                    <a href="https://www.instagram.com/invisiveisajustica/" aria-label="Instagram do Guanyin"
+                        class="inline-block mt-3 text-ouro">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <rect x="3" y="3" width="18" height="18" rx="5" />
+                            <circle cx="12" cy="12" r="4" />
+                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-l border-creme/60 pl-5 md:border-0 md:pl-0 text-xs flex flex-col md:flex-row md:justify-between gap-3">
+                <img src="assets/img/logo-if.png" alt="IFRN" class="h-10 w-auto self-end shrink-0">
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
